@@ -61,14 +61,7 @@ function ConditionalFooterAndSocialIcons() {
   }
 
   return (
-    <>
       <SocialIcons />
-      <footer className="rodape bg-dark text-white text-center py-3 d-none d-md-block">
-        <Container>
-          <span>Desenvolvido por @luizadaso</span>
-        </Container>
-      </footer>
-    </>
   );
 }
 
